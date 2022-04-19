@@ -1,5 +1,5 @@
 Create: Ability(abil_index)
-* function ShouldDisplayCharges()
+* function ShouldDisplayCharges() // ability:ShouldDisplayCharges()
 * function GetEffectiveLevel()
 * function GetPurchaser()
 * function IsToggle()
