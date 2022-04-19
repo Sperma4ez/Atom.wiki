@@ -1,5 +1,6 @@
 > OnTeamVisibilityChanged
 > * function OnTeamVisibilityChanged(Entity, NewState)
+> 
 > OnTrackingProjectileCreate
 > * function OnTrackingProjectileCreate(path, shortname, sourceindex, targetindex, speed, index, IsAttack)
 > OnTrackingProjectileLocatedCreate
