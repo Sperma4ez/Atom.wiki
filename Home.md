@@ -1,1 +1,1 @@
-Welcome to the Atom wiki!
+Atom API
