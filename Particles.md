@@ -1,2 +1,2 @@
-* Particle function CreateParticle(string particle_name, int AttachType, Entity entity)
+* Particle function CreateParticle(string particle_name, int AttachType, Entity entity) // Particle.CreateParticle
 * Particle function CreateColoredParticle(float range, Vector color, Vector position, int AttachType, Entity entity)
