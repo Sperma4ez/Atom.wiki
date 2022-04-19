@@ -1,0 +1,13 @@
+* string function GetFullName() // projectile:GetFullName()
+* string function GetName()
+* float function GetCreateTime() // GameTime
+* Vector function GetOrigin()
+* Vector function GetCurrentPosition()
+* Vector function GetEndPosition()
+* Vector function GetVelocity()
+* Vector function GetAcceleration()
+* Entity function GetEntity()
+* int function GetIndex()
+* float function GetSpeed()
+* float function GetFowRadius()
+* float function GetDistance()
