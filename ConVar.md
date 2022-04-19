@@ -1,1 +1,10 @@
-IsValid
+* function IsValid()
+* function GetName()
+* function GetBool()
+* function SetBool(bool value)
+* function GetInt()
+* function SetInt(int value)
+* function GetFloat()
+* function SetFloat(float value)
+* function GetString()
+* function SetString(const char* value)
