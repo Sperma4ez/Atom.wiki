@@ -7,3 +7,4 @@
 * bool IsInGame()
 * bool IsConnected()
 * void ExecuteCmd(string cmd)
+* ConVar SearchConVar(string convar)
