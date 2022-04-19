@@ -28,11 +28,11 @@
 > OnModifierDestroy
 > * function OnModifierDestroy(modifier)
 > 
-> OnEntityDestroy
-> * function OnEntityDestroy(entity)
-> 
 > OnEntityCreate
 > * function OnEntityCreate(entity)
+> 
+> OnEntityDestroy
+> * function OnEntityDestroy(entity)
 > 
 > OnUpdate
 > * function OnUpdate()
@@ -49,4 +49,7 @@
 > * * * return false
 > * * end
 > * ennd
+> 
+> OnGameEvent
+> * function OnGameEvent(event)
 > 
