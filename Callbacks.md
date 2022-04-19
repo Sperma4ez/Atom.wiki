@@ -45,7 +45,7 @@
 > 
 > OnKeyEvent
 > * function OnKeyEvent(State, ButtonCode)
-> * * if (ButtonCode = 0) then
+> * * if (ButtonCode == 0) then
 > * * * return false
 > * * end
 > * ennd
