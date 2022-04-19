@@ -1,0 +1,6 @@
+* string function GetName() // event:GetName()
+* bool function GetBool(string argname)
+* int function GetInt(string argname)
+* int64 function GetInt64(string argname)
+* float function GetFloat(string argname)
+* string function GetString(string argname)
