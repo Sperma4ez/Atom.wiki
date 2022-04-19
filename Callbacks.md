@@ -25,3 +25,28 @@
 > OnModifierCreate
 > * function OnModifierCreate(modifier)
 > 
+> OnModifierDestroy
+> * function OnModifierDestroy(modifier)
+> 
+> OnEntityDestroy
+> * function OnEntityDestroy(entity)
+> 
+> OnEntityCreate
+> * function OnEntityCreate(entity)
+> 
+> OnUpdate
+> * function OnUpdate()
+> 
+> OnDraw
+> * function OnDraw()
+> 
+> OnFrameStage
+> * function OnFrameStage(int FrameStage)
+> 
+> OnKeyEvent
+> * function OnKeyEvent(State, ButtonCode)
+> * * if (ButtonCode = 0) then
+> * * * return false
+> * * end
+> * ennd
+> 
