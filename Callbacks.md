@@ -48,7 +48,7 @@
 > * * if (ButtonCode == 0) then
 > * * * return false
 > * * end
-> * ennd
+> * end
 > 
 > OnGameEvent
 > * function OnGameEvent(event)
