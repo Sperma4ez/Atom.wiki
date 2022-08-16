@@ -1,6 +1,4 @@
-* bool function IsValid() // convar:IsValid()
-* string function GetName()
-* bool function GetBool()
+* bool function GetBool() // GetBool()
 * void function SetBool(bool value)
 * int function GetInt()
 * void function SetInt(int value)
